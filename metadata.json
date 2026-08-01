@@ -1,0 +1,11 @@
+{
+  "name": "Chaos Cogitatum - columbae oscillant, domi sumus",
+  "description": "A high-fidelity Neural IDE and offline AI ecosystem. Features automatic file trees, real-time UI previewing, AI-driven documentation generation, and full project neural analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
